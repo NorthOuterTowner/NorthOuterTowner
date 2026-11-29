@@ -67,7 +67,7 @@
 </table>
 
 - 🎓 Undergraduate student majoring in Software Engineering at **Beijing Jiaotong University** 
-- ![Ericsson](https://img.shields.io/badge/-000000?style=flat&logo=ericsson&logoColor=white) Working as a software engineer at Ericsson
+- ![Ericsson](https://img.shields.io/badge/-000000?style=flat&logo=ericsson&logoColor=white) Working as a **Radio Engineer** at Ericsson
 - 🚀 My passion lies in building efficient systems and applying **ML / DL / LLM** technologies to solve real-world problems, especially in the **hardware design** domain.
 - 📫 Contact: [lrz08302005@163.com](mailto:lrz08302005@163.com) | [lrz08302005@gmail.com](mailto:lrz08302005@gmail.com)
 
